@@ -1,8 +1,12 @@
 # وصال — منصة الدعم النفسي | Wissal — Mental Health Support Platform
 
+🌐 **الموقع المباشر | Live Demo:** [https://wissal-platform.vercel.app/](https://wissal-platform.vercel.app/)
+
 ## العربية
 
 **وصال** مساحة عربية آمنة للدعم النفسي، مجانية وسرية بالكامل، تربطك باختصاصيي صحة نفسية يسمعونك بدون حكم ولا نماذج معقدة.
+
+- **رابط المعاينة المباشرة (Vercel):** https://wissal-platform.vercel.app/
 
 ### أبرز المميزات
 - **واجهة عربية أصيلة (RTL):** تصميم دافئ ومريح نفسيًا بخط العناوين المخصص `WissalDisplay` وخط النصوص `IBM Plex Sans Arabic`.
@@ -25,6 +29,8 @@ npm run build
 ## English
 
 **Wissal (وصال)** is a free, confidential, judgment-free Arabic mental health support platform built with React, Tailwind CSS, and Framer Motion.
+
+- **Live Deployment (Vercel):** https://wissal-platform.vercel.app/
 
 ### Key Highlights
 - **RTL-First Warm Craft:** Custom `'WissalDisplay'` display typography paired with `'IBM Plex Sans Arabic'` body text and tactile warm paper/apricot surfaces.
